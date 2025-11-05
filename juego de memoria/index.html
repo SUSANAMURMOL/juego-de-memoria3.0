@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Juego de Memoria</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <h1>🧠 Juego de Memoria</h1>
+
+    <div class="info">
+        <div class="info-box jugador">
+            <span>👤 Jugador: <span id="jugador"></span></span>
+        </div>
+        <div class="info-box tiempo">
+            <span>⏱️ Tiempo: <span id="tiempo">0</span> s</span>
+        </div>
+        <div class="info-box aciertos">
+            <span>✅ Aciertos: <span id="aciertos">0</span></span>
+        </div>
+        <div class="info-box intentos">
+            <span>📘 Intentos: <span id="intentos">0</span></span>
+        </div>
+    </div>
+    
+    <div class="stats-container">
+        <div class="stat">
+            <span>🏆 Rondas Ganadas:</span>
+            <span id="rondas-ganadas">0</span>
+        </div>
+    </div>
+
+    <div id="mensaje-victoria" class="mensaje-oculto">
+        <h2 id="mensaje-titulo">¡Felicidades!</h2> 
+        <p id="mensaje-contenido"></p>
+        <button onclick="reiniciarJuego()">Jugar de Nuevo</button>
+    </div>
+
+    <div class="niveles">
+        <button id="facil">Fácil 🌸</button>
+        <button id="medio">Medio 🌼</button>
+        <button id="dificil">Difícil 🔥</button>
+    </div>
+
+    <div id="tablero-contenedor">
+        <div id="tablero" class="tablero"></div>
+    </div>
+
+    <audio id="sonido-acierto" src="sounds/jump.wav" preload="auto"></audio>
+    <audio id="sonido-fallo" src="sounds/explosion.wav" preload="auto"></audio>
+    <audio id="sonido-ganar" src="sounds/powerUp.wav" preload="auto"></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
